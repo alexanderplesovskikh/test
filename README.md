@@ -9,10 +9,10 @@ dataset_info:
     dtype: large_string
   splits:
   - name: train
-    num_bytes: 20626240
-    num_examples: 10856
-  download_size: 4179700
-  dataset_size: 20626240
+    num_bytes: 21115471
+    num_examples: 11117
+  download_size: 4276405
+  dataset_size: 21115471
 configs:
 - config_name: default
   data_files:
